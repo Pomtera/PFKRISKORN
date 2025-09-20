@@ -1,12 +1,5 @@
-import logoImage from './assets/CHUCKY.png';
-import InstaImage from './assets/Insta.png';
-import FaceImage from './assets/face.png';
-import LineImage from './assets/Line.png';
-import PhoneImage from './assets/Phone.png';
-
 import './Contact.css';
 import { useState, useEffect } from 'react';
-
 
 function Contact() {
   const [visitCount, setVisitCount] = useState(0);
@@ -53,10 +46,15 @@ function Contact() {
       <nav className="navbar navbar-expand-lg fixed-top custom-navbar">
         <div className="container-fluid px-5">
           <a className="navbar-brand fw-bold text-white d-flex align-items-center" href="HOME">
-            <img href="/" src={logoImage} alt="Logo" height="60" className="me-2" />
+            <img src="/CHUCKY.png" alt="Logo" height="60" className="me-2" />
             MyPortfolio
           </a>
-          <button className="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <button
+            className="navbar-toggler text-white"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
             <span className="navbar-toggler-icon"></span>
           </button>
           <div className="collapse navbar-collapse" id="navbarNav">
@@ -64,7 +62,11 @@ function Contact() {
               <li className="nav-item"><a className="nav-link text-white fw-medium" href="Profile">PROFILE</a></li>
               <li className="nav-item"><a className="nav-link text-white fw-medium" href="HOME">PROJECT</a></li>
               <li className="nav-item"><a className="nav-link text-danger fw-medium" href="/">LOGOUT</a></li>
-              <li className="nav-item"><a className="btn btn-outline-warning fw-bold px-3 py-2" href="/Resume.pdf" download>Download PDF</a></li>
+              <li className="nav-item">
+                <a className="btn btn-outline-warning fw-bold px-3 py-2" href="/Resume.pdf" download>
+                  Download PDF
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -118,34 +120,31 @@ function Contact() {
 
         <div className="Insta">
           <a href="https://www.instagram.com/kskter_/" target="_blank" rel="noreferrer">
-            <img src={InstaImage} alt="Instagram" />
+            <img src="/Insta.png" alt="Instagram" />
             <p className='IN'>kskter_</p>
           </a>
         </div>
 
-
         <div className="Facebook">
           <a href="https://www.facebook.com/pomtam.love" target="_blank" rel="noreferrer">
-            <img src={FaceImage} alt="Facebook" />
+            <img src="/face.png" alt="Facebook" />
             <p className='Face'>KRISKORN PANYAPORN</p>
           </a>
         </div>
 
         <div className="Line">
           <a href="https://line.me/ti/p/~Pomter" target="_blank" rel="noreferrer">
-            <img src={LineImage} alt="Line" />
+            <img src="/Line.png" alt="Line" />
             <p className='LI'>ID:Pomter</p>
           </a>
         </div>
 
         <div className="Phone">
           <a href="tel:0970639263">
-            <img src={PhoneImage} alt="Line" />
+            <img src="/Phone.png" alt="Phone" />
             <p className='Ph'>Tel:0970639263</p>
           </a>
         </div>
-
-
       </section>
 
       <footer className="footer">
